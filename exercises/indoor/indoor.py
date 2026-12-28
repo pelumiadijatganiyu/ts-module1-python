@@ -1,0 +1,7 @@
+name = input ("WHAT'S YOUR NAME")
+print(name.lower())
+name = input("what's your name")
+print(name.upper())
+something = input("where are you from")
+print(something.lower())
+print("ok nice to meet you", name, "from", something , " it's a pleasure to meet you")
